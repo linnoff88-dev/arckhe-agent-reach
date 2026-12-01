@@ -311,7 +311,7 @@ douyin-mcp-serverをインストールすれば、`mcporter call 'douyin.parse_d
   <img src="wechat-group-qr.jpg" width="280" alt="WeChat QR">
 </p>
 
-> バグ報告や機能リクエストは [GitHub Issues](https://github.com/Panniantong/Agent-Reach/issues) をご利用ください — 追跡が容易です。
+> バグ報告や機能リクエストは [GitHub Issues](https://github.com/Panniantong/arckhe-Agent-Reach/issues) をご利用ください — 追跡が容易です。
 
 ## ライセンス
 

@@ -67,4 +67,4 @@ agent-reach check
 
 ---
 
-*ARCKHé AI · Repositório adaptado de [Panniantong/agent-reach](https://github.com/Panniantong/agent-reach) (MIT)*
+*ARCKHÉ AI · Repositório adaptado de [Panniantong/agent-reach](https://github.com/Panniantong/agent-reach) (MIT)*

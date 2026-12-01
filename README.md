@@ -1,3 +1,5 @@
+[![arckhe-Agent-Reach — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-Agent-Reach/)
+
 <h1 align="center">👁️ Agent Reach</h1>
 
 <p align="center">
@@ -346,7 +348,7 @@ Yes! Agent Reach is an installer + configuration tool — any AI coding agent th
   <img src="docs/wechat-group-qr.jpg" width="280" alt="WeChat QR">
 </p>
 
-> Bug 反馈和功能请求请用 [GitHub Issues](https://github.com/Panniantong/Agent-Reach/issues)，更容易跟踪。
+> Bug 反馈和功能请求请用 [GitHub Issues](https://github.com/Panniantong/arckhe-Agent-Reach/issues)，更容易跟踪。
 
 ## License
 
