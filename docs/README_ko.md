@@ -340,7 +340,7 @@ douyin-mcp-server를 설치한 다음, 에이전트가 `mcporter call 'douyin.pa
   <img src="wechat-group-qr.jpg" width="280" alt="WeChat QR">
 </p>
 
-> 버그 보고 및 기능 요청은 [GitHub Issues](https://github.com/Panniantong/arckhe-Agent-Reach/issues)를 이용해주세요 — 추적이 더 수월합니다.
+> 버그 보고 및 기능 요청은 [GitHub Issues](https://github.com/Panniantong/arckhe-agent-reach/issues)를 이용해주세요 — 추적이 더 수월합니다.
 
 ## 라이선스
 

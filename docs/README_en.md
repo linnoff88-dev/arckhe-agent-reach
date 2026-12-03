@@ -331,7 +331,7 @@ For collaboration or questions, add me on WeChat — I'll invite you to the comm
   <img src="wechat-group-qr.jpg" width="280" alt="WeChat QR">
 </p>
 
-> For bug reports and feature requests, please use [GitHub Issues](https://github.com/Panniantong/arckhe-Agent-Reach/issues) — easier to track.
+> For bug reports and feature requests, please use [GitHub Issues](https://github.com/Panniantong/arckhe-agent-reach/issues) — easier to track.
 
 ## License
 
